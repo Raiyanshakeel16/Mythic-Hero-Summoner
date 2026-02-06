@@ -1,0 +1,5 @@
+{
+  "name": "Mythic Hero Summoner",
+  "description": "A high-end fantasy character generator that uses Gemini AI to bring Mage, Rogue, and Warrior classes to life with unique lore and attributes.",
+  "requestFramePermissions": []
+}
